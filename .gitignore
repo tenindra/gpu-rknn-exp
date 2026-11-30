@@ -1,0 +1,7 @@
+build*/
+/data/
+results/
+plots/dat/
+plots/tables/
+plots/*.pdf
+__pycache__/
