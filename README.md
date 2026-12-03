@@ -1,6 +1,6 @@
 # Experimental Framework for Evaluating Spatial RkNN Queries on GPGPU and Ray Tracing Hardware
 
-This repository contains a framework to evaluate the performance of Reverse k Nearest Neighbors (RkNN) query processing on CPUs, GPUs (CUDA), and ray tracing hardware (NVIDIA OptiX). It provides our ray-tracing and CUDA methods incorporating spatial pruning, implementations of published CPU and GPU algorithms, and scripts to prepare datasets, run all experiments, and reproduce the figures in the paper. Released under the MIT license.
+This repository is associated with a paper under review and contains a framework to evaluate the performance of Reverse k Nearest Neighbors (RkNN) query processing on CPUs, GPUs (CUDA), and ray tracing hardware (NVIDIA OptiX). It provides our ray-tracing and CUDA methods incorporating spatial pruning, implementations of published CPU and GPU algorithms, and scripts to prepare datasets, run all experiments, and reproduce the figures in the paper. Released under the MIT license.
 
 <!-- 
 Please cite the paper if you use our code:
